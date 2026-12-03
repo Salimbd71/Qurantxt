@@ -1,16 +1,16 @@
 {
   "status": "success",
   "timezone": "Asia/Dhaka",
-  "gregorian": "2026-12-03",
+  "gregorian": "2026-12-04",
   "hijri": {
-    "day": 22,
+    "day": 23,
     "month_number": 6,
     "month_en": "Jumada al-Akhirah",
     "month_bn": "জমাদিউস সানি",
     "year": 1448,
-    "full_bn": "22 জমাদিউস সানি 1448 হিজরী",
-    "full_en": "22 Jumada al-Akhirah 1448 AH",
-    "date": "1448-06-22"
+    "full_bn": "23 জমাদিউস সানি 1448 হিজরী",
+    "full_en": "23 Jumada al-Akhirah 1448 AH",
+    "date": "1448-06-23"
   },
-  "updated_at": "2026-12-03T01:38:10.521290+06:00"
+  "updated_at": "2026-12-04T01:09:50.671437+06:00"
 }
